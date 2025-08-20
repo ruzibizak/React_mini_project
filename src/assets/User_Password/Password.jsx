@@ -32,7 +32,7 @@ function Password() {
         Password Strength Checker
       </h1>
 
-      {/* Password input with eye */}
+      
       <div className="flex items-center border rounded-md overflow-hidden mb-4">
         <input
           type="password"
@@ -45,7 +45,7 @@ function Password() {
         </button>
       </div>
 
-      {/* Password requirements */}
+    
       <ul className="mb-4 space-y-2">
         <li className="flex items-center gap-2">
           <input type="checkbox" checked={passlength} readOnly className="accent-green-500" />
@@ -60,22 +60,22 @@ function Password() {
           <span>Contains lowercase character</span>
         </li>
         <li className="flex items-center gap-2">
-          <input type="checkbox"  checked={hasDigit}readOnly className="accent-green-500" />
+          <input type="checkbox"  checked={hasDigit} readOnly className="accent-green-500" />
           <span>Contains a digit</span>
         </li>
         <li className="flex items-center gap-2">
-          <input type="checkbox"  checked={hasSpecialChar}readOnly className="accent-green-500" />
+          <input type="checkbox"  checked={hasSpecialChar} readOnly className="accent-green-500" />
           <span>Contains a special character</span>
         </li>
       </ul>
 
-      {/* Submit button */}
+      
       <button className="w-full bg-red-500 text-white py-2 rounded hover:bg-red-600 transition" onClick={handlesubmit}>
       
         Submit
       </button>
 
-      {/* Display created password */}
+     
       <p className="mt-4 text-center font-semibold text-gray-700">
   Created password:{" "}
   <span className="text-red-500">
